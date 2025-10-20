@@ -1,46 +1,50 @@
-# Wallet Web
+# 💸 pTran — Personal Transaction Manager
 
-React web port of the Expo wallet app. Uses Vite, React Router, and Clerk for auth.
+**pTran** is a cross-platform **personal transaction management system** that helps users track income, expenses, and overall balance — accessible via **web**, **mobile app**, and **REST API**.
 
-## Prerequisites
-- Node 18+
-- Clerk application with a Publishable Key
+It includes:
+- **Wallet API** → Backend (Node.js + Express + PostgreSQL)
+- **Wallet App** → Mobile app (React Native + Expo)
+- **Wallet Web** → Website (React.js)
 
-## Setup
+---
 
-1) Install dependencies:
+## 🚀 Repositories
 
-```bash
-cd web
-npm install
-```
+| Component | Description | Repository |
+|------------|-------------|-------------|
+| 🧩 **Backend (API)** | Node.js REST API with Clerk authentication, PostgreSQL (Neon), and Redis rate limiting | [wallet-api](https://github.com/Rit19081/wallet-api) |
+| 📱 **Mobile App** | React Native (Expo) app with secure login and real-time transaction tracking | [wallet-app](https://github.com/Rit19081/wallet-app) |
+| 💻 **Web App** | React.js website for managing transactions and viewing summary dashboards | [wallet-web](https://github.com/Rit19081/wallet-web) |
 
-2) Create env file and set Clerk key:
+---
 
-```bash
-# Windows PowerShell
-Copy-Item .env.example .env.local
-# or bash
-cp .env.example .env.local
-# then edit .env.local and set VITE_CLERK_PUBLISHABLE_KEY
-```
+## ⚙️ Features
 
-3) Start the app:
+- 🔐 **Secure Authentication** using [Clerk](https://clerk.com/)  
+- 💾 **Cloud Database** hosted on [Neon PostgreSQL](https://neon.tech/)  
+- 🚦 **API Rate Limiting** with [Upstash Redis](https://upstash.com/)  
+- 💰 Record **Income and Expenses** with automatic categorization  
+- 📊 **Dynamic Summary Dashboard** — Total Income, Expenses & Net Balance  
+- 🔄 Unified experience across **Web**, **App**, and **API**
 
-```bash
-npm run dev
-```
+---
 
-The backend API base URL is defined in `src/constants/api.ts`. It currently points to the hosted Render URL and can be switched to local.
+## 🛠️ Tech Stack
 
-## Scripts
-- npm run dev – start dev server
-- npm run build – type-check and build
-- npm run preview – preview production build
+**Frontend:**
+- React.js, React Native (Expo)
+- Clerk Authentication  
+- TailwindCSS / Styled Components  
 
-## Structure
-- `src/routes.tsx` – routes with auth guard
-- `src/screens/*` – pages (`HomePage`, `CreatePage`, `SignInPage`, `SignUpPage`)
-- `src/hooks/useTransactions.ts` – data fetching and actions
-- `src/constants/api.ts` – API base URL
-- `src/lib/utils.ts` – helpers
+**Backend:**
+- Node.js, Express.js  
+- PostgreSQL (Neon)  
+- Upstash Redis (Rate Limiting)
+
+---
+
+## 📸 Screenshots (Optional)
+
+You can include screenshots or GIFs later like this:
+
